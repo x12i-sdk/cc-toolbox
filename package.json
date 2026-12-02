@@ -1,0 +1,22 @@
+{
+  "name": "cc-toolbox-usage",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Usage example for @x12i/cc-toolbox: run the public quickstart without production credentials.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/index.mjs",
+    "check": "node --check src/index.mjs"
+  },
+  "dependencies": {
+    "@x12i/cc-toolbox": "1.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/x12i-sdk/cc-toolbox.git"
+  },
+  "homepage": "https://www.npmjs.com/package/@x12i/cc-toolbox"
+}
